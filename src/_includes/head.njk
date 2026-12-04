@@ -1,0 +1,35 @@
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.replace("no-js", "js")</script>
+  {%- set pageTitle = (title + " | " + site.name) if title else (site.name + " | " + site.tagline) %}
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="canonical" href="{{ page.url | absolute }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ title or site.name }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ page.url | absolute }}">
+  <meta property="og:image" content="{% ogImage ogPhoto or 'spin' %}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ (ogPhoto or 'spin') | alt }}">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  {#- Inter Tight for all text; Archivo (heaviest, widest) for the logo, only the letters in "Casa Sera". -#}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&text=CasSer&display=block">
+  {#- Anton, SOMA's bold logo font, only for "SOMA" in the footer credit. -#}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&text=SOMA&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css?v=13">
+  {%- if schema %}
+  <script type="application/ld+json">{{ schema | dump | safe }}</script>
+  {%- endif %}

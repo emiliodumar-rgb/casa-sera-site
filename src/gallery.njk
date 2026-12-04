@@ -1,0 +1,124 @@
+---
+layout: base.njk
+permalink: /gallery/
+title: Gallery
+description: "More from Casa Sera: photographs on 35mm and Super 8 film. Melbourne, Sydney & Noosa, Australia, and worldwide."
+---
+{#-
+  The gallery uses the same stream as the main page: each .row sits on a 12-column grid,
+  --at picks the columns, --drop pushes an item down, and on phones --mw / --ml set width and margin.
+  Photo nicknames come from src/_data/photos.js; Super 8 loops from src/assets/video.
+-#}
+<div class="stream">
+
+  <div class="row" id="top">
+    <div class="intro" style="--at: 1 / 9">
+      <h1 class="display">More<br>moments.</h1>
+      <p class="lede">A wider look at what we do. Scenes from the day, prep, greetings, candids, the lot!<br><em>Mostly on film.</em></p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 8">{% figure "ji-steps", "(min-width: 60em) 46vw, 100vw" %}</div>
+    <div style="--at: 9 / 13; --drop: 40%; --mw: 70%; --ml: auto">{% figure "palmchapel", "(min-width: 60em) 26vw, 70vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 2 / 6; --mw: 72%">{% figure "chapel", "(min-width: 60em) 26vw, 72vw" %}</div>
+    <div style="--at: 7 / 13">
+      {% set reel = { name: "getready-loop", label: "Super 8 film: a bride clasps her hands, smiles out a window, then stands in silhouette against the garden in her gown." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 3 / 13">{% figure "palms", "(min-width: 60em) 66vw, 100vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 5; --mw: 72%">{% figure "ji-groomsmen", "(min-width: 60em) 26vw, 72vw" %}</div>
+    <div style="--at: 6 / 9; --drop: 30%; --mw: 60%; --ml: auto">{% figure "lipstick", "(min-width: 60em) 20vw, 60vw" %}</div>
+    <div style="--at: 10 / 13; --drop: 10%; --mw: 72%">{% figure "ji-candles", "(min-width: 60em) 20vw, 72vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 2 / 10">
+      {% set reel = { name: "laugh-loop", label: "Super 8 film: close up of a woman with dark hair and gold earrings looking into the camera." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 6">{% figure "spin", "(min-width: 60em) 33vw, 100vw" %}</div>
+    <div style="--at: 8 / 12; --drop: 40%; --mw: 70%; --ml: auto">{% figure "ji-statue", "(min-width: 60em) 26vw, 70vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 4 / 12">{% figure "cards", "(min-width: 60em) 53vw, 100vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 5; --mw: 72%">{% figure "ji-kiss", "(min-width: 60em) 26vw, 72vw" %}</div>
+    <div style="--at: 6 / 9; --drop: 30%; --mw: 60%; --ml: auto">{% figure "bluedoor", "(min-width: 60em) 20vw, 60vw" %}</div>
+    <div style="--at: 10 / 13; --drop: 10%; --mw: 72%">{% figure "aqueduct", "(min-width: 60em) 20vw, 72vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 4 / 13">
+      {% set reel = { name: "bridesmaids-loop", label: "Super 8 film: bridesmaids in plum dresses laugh together, then a black vintage Rolls-Royce waits in the drive." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 2 / 5; --drop: 25%; --mw: 60%">{% figure "ji-poppies", "(min-width: 60em) 20vw, 60vw" %}</div>
+    <div style="--at: 7 / 13; --mw: 88%; --ml: auto">{% figure "palmsprings", "(min-width: 60em) 40vw, 88vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 5; --mw: 72%">{% figure "wardrobe", "(min-width: 60em) 26vw, 72vw" %}</div>
+    <div style="--at: 7 / 11; --drop: 30%; --mw: 70%; --ml: auto">{% figure "ji-bwcar", "(min-width: 60em) 26vw, 70vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 2 / 10">
+      {% set reel = { name: "window-loop", label: "Super 8 film: a woman in a pale dress stands at an open doorway, one arm raised against the frame." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 2 / 7; --mw: 80%">{% figure "ji-veillook", "(min-width: 60em) 33vw, 80vw" %}</div>
+    <div style="--at: 9 / 13; --drop: 35%; --mw: 70%; --ml: auto">{% figure "azulejo", "(min-width: 60em) 26vw, 70vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 8">{% figure "fatherson", "(min-width: 60em) 46vw, 100vw" %}</div>
+    <div style="--at: 9 / 13; --drop: 35%; --mw: 60%; --ml: auto">{% figure "earrings", "(min-width: 60em) 20vw, 60vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 2 / 5; --drop: 20%; --mw: 60%">{% figure "flowers", "(min-width: 60em) 20vw, 60vw" %}</div>
+    <div style="--at: 6 / 13; --mw: 88%; --ml: auto">{% figure "ji-bench", "(min-width: 60em) 46vw, 88vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 6; --mw: 78%">{% figure "window", "(min-width: 60em) 33vw, 78vw" %}</div>
+    <div style="--at: 8 / 13; --drop: 35%; --mw: 80%; --ml: auto">{% figure "bridge", "(min-width: 60em) 33vw, 80vw" %}</div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 4 / 13">
+      {% set reel = { name: "mantel-loop", label: "Super 8 film: a woman in a black halter dress leans on a mantelpiece and looks into the camera." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="text" style="--at: 1 / 9">
+      <p class="lede">Like what you see?</p>
+      <a class="pill" href="/home/#contact">Get in touch <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+</div>

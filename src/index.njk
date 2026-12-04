@@ -1,0 +1,24 @@
+---
+layout: splash.njk
+description: "Casa Sera is wedding photography on 35mm and Super 8 film by photographer Emilio Dümar. Melbourne, Sydney & Noosa, Australia, and destination weddings worldwide."
+ogPhoto: ji-veilcar
+---
+{#- The landing page: a Super 8 loop filling the screen. Click anywhere to enter the site (/home/). -#}
+<a class="splash" href="/home/">
+  <video class="splash__video" autoplay muted loop playsinline
+    poster="/assets/video/wedding-loop-poster.jpg" aria-hidden="true">
+    <source src="/assets/video/wedding-loop-1280.mp4" type="video/mp4" media="(min-width: 48em)">
+    <source src="/assets/video/wedding-loop-720.mp4" type="video/mp4">
+  </video>
+  <span class="splash__inner">
+    {#- Each letter is its own span so they slant one after another on hover, like the menu logo. -#}
+    <span class="splash__logo logo" role="img" aria-label="{{ site.name }}">
+      {%- for ch in site.name | list %}<span aria-hidden="true" style="--i: {{ loop.index0 }}">{{ ch }}</span>{% endfor -%}
+    </span>
+    <span class="splash__enter">Enter</span>
+  </span>
+</a>
+<script>
+  // People who've asked their device to reduce motion see the still instead.
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelector(".splash__video").pause();
+</script>

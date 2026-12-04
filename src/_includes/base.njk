@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-AU" class="no-js">
+<head>
+  {% include "head.njk" %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="index">
+    {#- Logo: each letter is its own span so they can slant one after another on hover. Goes back to the video landing page. -#}
+    <a class="index__name logo" href="/" aria-label="{{ site.name }}, back to the start">
+      {%- for ch in site.name | list %}<span aria-hidden="true" style="--i: {{ loop.index0 }}">{{ ch }}</span>{% endfor -%}
+    </a>
+    <button class="index__toggle" type="button" aria-expanded="false" aria-controls="index-menu">
+      <span class="index__open">Menu</span><span class="index__close">Close</span>
+    </button>
+    <nav class="index__menu" id="index-menu" aria-label="Main">
+      <ul>
+        <li><a href="/home/#work">Work</a></li>
+        <li><a href="/gallery/"{% if page.url == "/gallery/" %} aria-current="page"{% endif %}>Gallery</a></li>
+        <li><a href="/home/#film">Why film?</a></li>
+        <li><a href="/home/#about">About</a></li>
+        <li><a href="/faq/"{% if page.url == "/faq/" %} aria-current="page"{% endif %}>FAQ</a></li>
+        <li><a href="/home/#contact">Get in touch <span aria-hidden="true">→</span></a></li>
+        <li class="index__gap"><a href="{{ site.instagram.url }}">Instagram</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    {{ content | safe }}
+  </main>
+
+  <footer class="foot">
+    <p class="foot__name">{{ site.name }}</p>
+    <p>{{ site.places }} &amp; worldwide</p>
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p><a href="{{ site.instagram.url }}">Instagram</a></p>
+    <p>A <a href="{{ site.agency.url }}" rel="noopener">{{ site.agency.name }}</a> studio</p>
+    <p>Website by <a class="soma-mark" href="{{ site.builtBy.url }}" rel="noopener">{{ site.builtBy.name }}</a></p>
+  </footer>
+
+  <script src="/assets/js/site.js?v=5" defer></script>
+</body>
+</html>

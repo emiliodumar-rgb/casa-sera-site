@@ -1,0 +1,134 @@
+---
+layout: base.njk
+permalink: /home/
+description: "Casa Sera is wedding photography on 35mm and Super 8 film by photographer Emilio Dümar. Melbourne, Sydney & Noosa, Australia, and destination weddings worldwide."
+ogPhoto: ji-veilcar
+schema:
+  "@context": "https://schema.org"
+  "@type": "ProfessionalService"
+  name: "Casa Sera"
+  description: "Wedding photography on 35mm and Super 8 film by Emilio Dümar."
+  areaServed: ["Melbourne", "Sydney", "Noosa", "Australia", "Worldwide"]
+  founder: { "@type": "Person", name: "Emilio Dümar" }
+  parentOrganization: { "@type": "Organization", name: "Deséjo", url: "https://desejo.world" }
+---
+{#-
+  The main site is this one page (the video landing page is index.njk). Each .row sits on a 12-column grid:
+  --at picks the columns, --drop pushes an item down. On phones, --mw sets
+  an item's width and --ml its left margin.
+  The menu links jump to the sections with ids: work, film, about, contact.
+-#}
+<div class="stream">
+
+  <div class="row" id="top">
+    <div class="intro" style="--at: 1 / 8">
+      <h1 class="display">Weddings<br>on film.</h1>
+      <p class="lede lede--wide">Creating the nostalgic imagery of weddings like they are remembered.<br>Melbourne, Sydney &amp; Noosa, Australia.<br>+ anywhere else in the world at your <span style="white-space: nowrap">say-so.</span></p>
+      <a class="pill" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="intro__photo" style="--at: 9 / 13; --mw: 70%; --ml: auto">{% figure "ji-veilcar", "(min-width: 60em) 26vw, 70vw", { eager: true } %}</div>
+  </div>
+
+  <div class="row">
+    <div class="opening" style="--at: 1 / 13">
+      {% set reel = { name: "hero-loop", label: "Super 8 film: a woman in a white dress spins, then lies back laughing." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <section id="work" aria-label="Work">
+    <div class="row">
+      <div style="--at: 1 / 7">{% figure "ji-lawn", "(min-width: 60em) 40vw, 100vw" %}</div>
+      <div style="--at: 8 / 12; --drop: 45%; --mw: 70%; --ml: auto">{% figure "veil", "(min-width: 60em) 26vw, 70vw" %}</div>
+    </div>
+    <div class="row">
+      <div style="--at: 4 / 13">{% figure "ji-rolls", "(min-width: 60em) 60vw, 100vw" %}</div>
+    </div>
+    <div class="row">
+      <div style="--at: 2 / 5; --drop: 30%; --mw: 60%">{% figure "hands", "(min-width: 60em) 20vw, 60vw" %}</div>
+      <div style="--at: 6 / 12; --mw: 88%; --ml: auto">{% figure "ji-cheek", "(min-width: 60em) 40vw, 88vw" %}</div>
+    </div>
+    <div class="row">
+      <div style="--at: 1 / 9">{% figure "dock", "(min-width: 60em) 53vw, 100vw" %}</div>
+      <div style="--at: 10 / 13; --drop: 25%; --mw: 70%; --ml: auto">{% figure "ji-portrait", "(min-width: 60em) 20vw, 70vw" %}</div>
+    </div>
+    <div class="row">
+      <p class="lede" style="--at: 1 / 9">Want to see more? <a class="more-link" href="/gallery/">Click here <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+
+  <section id="film" class="row" aria-labelledby="film-title">
+    <div class="text" style="--at: 1 / 8">
+      <h2 class="display" id="film-title">Why film?</h2>
+      <p class="lede">Because it looks the way memories feel. Warm, soft, a little grainy and never quite perfect.</p>
+      <p>A roll of film has 36 frames, so we can't just hold the button down and hope for the best. Every frame is chosen. Which means we spend your day watching you, not the back of a screen.</p>
+      <p>Super 8 is the stuff of old home movies. Short, flickering little films of your day that feel like they've been sitting in a shoebox for forty years <em>(in the best way).</em></p>
+      <p>It's mostly film, with a little digital tucked away for when the lights go down and the dancing starts.</p>
+    </div>
+    <div style="--at: 9 / 13; --drop: 20%; --mw: 70%; --ml: auto">{% figure "picnic", "(min-width: 60em) 26vw, 70vw" %}</div>
+  </section>
+
+  <div class="row">
+    <div style="--at: 3 / 11">
+      {% set reel = { name: "veil-loop", label: "Super 8 film: a flower girl peeks out a doorway, then a bride stands in the garden with her long lace veil spread out behind her." } %}
+      {% include "reel.njk" %}
+    </div>
+  </div>
+
+  <div class="row">
+    <div style="--at: 1 / 6; --mw: 78%">{% figure "ji-underveil", "(min-width: 60em) 33vw, 78vw" %}</div>
+    <div style="--at: 7 / 11; --drop: 30%; --mw: 72%; --ml: auto">{% figure "ji-veilglow", "(min-width: 60em) 26vw, 72vw" %}</div>
+  </div>
+
+  <section id="about" class="row" aria-labelledby="about-title">
+    <div class="text" style="--at: 1 / 8">
+      <div class="about-head">
+        <h2 class="display" id="about-title">Hi, we're<br>Casa Sera.</h2>
+        {%- if "me" | hasPhoto %}{% figure "me", "7rem" %}{% endif %}
+      </div>
+      <p class="lede">Founded by photographer Emilio Dümar after years shooting for fashion labels and magazines. Now at Casa Sera, we'd rather photograph you.</p>
+      <p>The vows, the speeches, the mess, your nan owning the dance floor. We're not here to line you up for hours. Bring your people, we'll bring the cameras, and together we'll make something that feels like you.</p>
+      <a class="pill" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="--at: 9 / 13; --drop: 40%; --mw: 66%; --ml: auto">{% figure "doorway", "(min-width: 60em) 26vw, 66vw" %}</div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="contact__inner">
+      <h2 class="display" id="contact-title">Getting married?<br>Let's talk.</h2>
+      <p class="contact__sub">Tell us a little about your day. Where, when, who. We'll get back to you soon.</p>
+
+      <form class="form" id="enquiry" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="enquiry">
+        <p class="visually-hidden"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="form__pair">
+          <label><span class="visually-hidden">Your names</span><input class="field" name="names" placeholder="Your names" autocomplete="name" required></label>
+          <label><span class="visually-hidden">Email</span><input class="field" type="email" name="email" placeholder="Email" autocomplete="email" required></label>
+        </div>
+        <div class="form__pair">
+          <label><span class="visually-hidden">Wedding date</span><input class="field" name="date" placeholder="Wedding date"></label>
+          <label><span class="visually-hidden">Where is it happening?</span><input class="field" name="where" placeholder="Where's it happening?"></label>
+        </div>
+        <fieldset>
+          <legend>What are you after?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="after" value="Photos"><span>Photos</span></label>
+            <label class="chip"><input type="radio" name="after" value="Super 8 film"><span>Super 8 film</span></label>
+            <label class="chip"><input type="radio" name="after" value="Photos and Super 8"><span>Both, please</span></label>
+            <label class="chip"><input type="radio" name="after" value="Not sure yet"><span>Not sure yet</span></label>
+          </div>
+        </fieldset>
+        <label><span class="visually-hidden">Tell us about it</span><textarea class="field" name="message" rows="4" placeholder="Tell us about it. The vibe, the people, anything."></textarea></label>
+        <button class="form__submit" type="submit">Send it</button>
+        <p class="form__fine">Prefer email? <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      </form>
+
+      <div class="form__done" role="status" hidden>
+        <p>Got it, thank you! We'll be in touch soon. And congratulations, by the way.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<a class="pill float-cta" href="#contact">Get in touch</a>
