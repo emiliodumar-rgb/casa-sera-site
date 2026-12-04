@@ -7,7 +7,7 @@ export default {
   // Both follow the domain above.
   url: `https://${domain}`,
   email: `hello@${domain}`,
-  instagram: { handle: "[@YOURHANDLE]", url: "#" },
+  instagram: { handle: "@casa__sera", url: "https://www.instagram.com/casa__sera/" },
   cities: "Melbourne, Sydney & Noosa",
   country: "Australia",
   places: "Melbourne, Sydney & Noosa, Australia",
