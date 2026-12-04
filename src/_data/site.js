@@ -13,7 +13,6 @@ export default {
   places: "Melbourne, Sydney & Noosa, Australia",
   tagline: "Wedding photography on film, Melbourne, Sydney & Noosa, Australia",
   agency: { name: "Deséjo", url: "https://desejo.world" },
-  // PLACEHOLDER: add the SOMA website address once it's live.
-  builtBy: { name: "SOMA", url: "#" },
+  builtBy: { name: "SOMA", url: "https://somacreativeagency.com" },
   year: new Date().getFullYear(),
 };
