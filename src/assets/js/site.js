@@ -86,36 +86,3 @@ const ENQUIRY_ENDPOINT = "https://script.google.com/macros/s/AKfycbwneZda57copa8
     }
   });
 })();
-
-// Super 8 loops: play while on screen, respect reduced motion, always pausable.
-(() => {
-  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  document.querySelectorAll(".reel").forEach((reel) => {
-    const video = reel.querySelector("video");
-    const button = reel.querySelector(".reel__toggle");
-    let userPaused = still;
-
-    const label = () => (button.textContent = video.paused ? "Play" : "Pause");
-    video.addEventListener("play", label);
-    video.addEventListener("pause", label);
-
-    button.addEventListener("click", () => {
-      userPaused = !video.paused;
-      if (userPaused) video.pause();
-      else video.play().catch(() => {});
-    });
-
-    new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !userPaused) {
-          video.preload = "auto";
-          video.play().catch(() => {});
-        } else if (!entry.isIntersecting) {
-          video.pause();
-        }
-      },
-      { threshold: 0.25 }
-    ).observe(video);
-  });
-})();

@@ -1,12 +1,12 @@
-{#- A muted, looping Super 8 clip. Set `reel` before including:
+{#- A silent, looping Super 8 clip. Set `reel` before including:
     {% set reel = { name: "hero-loop", label: "…" } %}{% include "reel.njk" %}
-    Files come from scripts/encode-video.sh. Plays only when on screen, and never
-    for people who've asked their device to reduce motion (they see the still). -#}
+    Files come from scripts/encode-video.sh. Always plays, with no controls:
+    the clips are silent, so there's nothing to pause or scrub. -#}
 <div class="reel">
-  <video muted loop playsinline preload="none"
+  <video autoplay muted loop playsinline preload="metadata"
+    disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback"
     poster="/assets/video/{{ reel.name }}-poster.jpg" aria-label="{{ reel.label }}">
     <source src="/assets/video/{{ reel.name }}-1280.mp4" type="video/mp4" media="(min-width: 48em)">
     <source src="/assets/video/{{ reel.name }}-720.mp4" type="video/mp4">
   </video>
-  <button class="reel__toggle" type="button">Play</button>
 </div>
