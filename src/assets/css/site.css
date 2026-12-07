@@ -301,6 +301,9 @@ textarea.field { resize: vertical; min-height: 8rem; }
 .faq__item { padding: 1.4rem 0 1.6rem; border-bottom: 1px solid var(--ink); }
 .faq__q { margin: 0 0 0.5em; font-size: 1.25rem; font-weight: 500; letter-spacing: -0.03em; line-height: 1.2; }
 .faq__a p { max-width: 52ch; }
+.prices { max-width: 52ch; margin: 1em 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
+.prices li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45em 0; border-bottom: 1px solid var(--ink); }
+.prices li span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (min-width: 48em) {
   .faq__item { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--edge); }
   .faq__q { margin: 0; }
