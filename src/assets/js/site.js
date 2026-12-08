@@ -77,6 +77,7 @@ const ENQUIRY_ENDPOINT = "https://script.google.com/macros/s/AKfycbwneZda57copa8
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload),
       });
+      if (window.fbq) fbq("track", "Lead", { content_name: "Wedding enquiry" });
       form.hidden = true;
       done.hidden = false;
       done.focus?.();
