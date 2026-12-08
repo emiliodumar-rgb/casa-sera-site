@@ -325,6 +325,9 @@ textarea.field { resize: vertical; min-height: 8rem; }
 /* "SOMA" in the credit matches SOMA's own bold logo (Anton, caps), in black */
 .soma-mark { font-family: "Anton", "Archivo", Impact, sans-serif; font-weight: 400; font-size: 1.15em; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink); }
 .soma-mark:hover { text-decoration: none; }
+/* Meta Pixel notice + opt-out (Meta Business Tools Terms): its own line under the credits */
+.foot .foot-pixel { flex-basis: 100%; max-width: 46ch; margin-top: 0.9rem; font-size: 11px; line-height: 1.5; color: var(--ink); }
+.foot .foot-pixel a { text-decoration: underline; text-underline-offset: 2px; }
 @media (min-width: 60em) {
   .foot { margin-left: var(--index-w); margin-right: var(--edge); padding-bottom: 2rem; }
 }
