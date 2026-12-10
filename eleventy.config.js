@@ -35,6 +35,7 @@ export default function (eleventyConfig) {
     "src/assets/favicon.svg": "favicon.svg",
     "src/assets/favicon-32.png": "favicon-32.png",
     "src/assets/apple-touch-icon.png": "apple-touch-icon.png",
+    "src/assets/email-logo.png": "email-logo.png",
   });
   eleventyConfig.addWatchTarget("src/assets/css/");
 
